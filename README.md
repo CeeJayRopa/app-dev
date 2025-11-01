@@ -1,2 +1,4 @@
 # app-dev
-My first repository
+# My Favorite Movie
+**Title:** The Lord of the Rings  
+*Genre:* Fantasy, Fiction
